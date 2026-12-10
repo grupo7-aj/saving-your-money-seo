@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost:4173/</loc></url>
+  <url><loc>http://localhost:4173/busqueda.html</loc></url>
+  <url><loc>http://localhost:4173/categorias.html</loc></url>
+  <url><loc>http://localhost:4173/destacados.html</loc></url>
+  <url><loc>http://localhost:4173/recomendacion-semana.html</loc></url>
+  <url><loc>http://localhost:4173/mi-cuenta.html</loc></url>
+  <url><loc>http://localhost:4173/sobre-nosotros.html</loc></url>
+  <url><loc>http://localhost:4173/ayuda.html</loc></url>
+</urlset>
