@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mi-cuenta
+
+Sitemap: https://saving-your-money-seo.vercel.app/sitemap.xml
