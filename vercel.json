@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/juego/ejemplo-juego",
+      "destination": "/juego/ejemplo.html"
+    }
+  ]
+}
